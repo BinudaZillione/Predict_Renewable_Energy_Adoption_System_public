@@ -7,10 +7,11 @@ import json
 import joblib
 import os
 import subprocess
+import sys
 
 st.set_page_config(page_title="Renewable Energy Adoption Dashboard", page_icon="🌍", layout="wide")
 
-BASE_DIR = r"d:\High Score Projects (Sahan)\K134\Predict_Renewable_Energy_Adoption_System"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_UNSCALED_PATH = os.path.join(BASE_DIR, "master_dataset_unscaled.csv")
 DATA_SCALED_PATH = os.path.join(BASE_DIR, "master_dataset_scaled.csv")
 ECO_RESULTS_PATH = os.path.join(BASE_DIR, "econometric_results.json")
@@ -40,7 +41,7 @@ def load_model(model_name):
 def run_script(script_name):
     script_path = os.path.join(BASE_DIR, script_name)
     try:
-        result = subprocess.run(["python", script_path], capture_output=True, text=True, cwd=BASE_DIR)
+        result = subprocess.run([sys.executable, script_path], capture_output=True, text=True, cwd=BASE_DIR)
         if result.returncode == 0:
             st.success(f"Successfully ran {script_name}!")
         else:

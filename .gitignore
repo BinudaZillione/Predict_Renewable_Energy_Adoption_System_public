@@ -57,3 +57,10 @@ tmp/
 
 # ✅ Python environment metadata
 .python-version
+
+# Keep key dataset and model files in repo (do not ignore)
+!master_dataset_unscaled.csv
+!master_dataset_scaled.csv
+!econometric_results.json
+!ml_results.json
+!models/
