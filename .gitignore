@@ -1,0 +1,59 @@
+# ✅ Virtual Environment
+venv/
+.env/
+.envrc/
+
+# ✅ Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ✅ Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# ✅ Environment variables
+.env
+
+# ✅ Logs
+*.log
+
+# ✅ OS files (Mac & Windows)
+.DS_Store
+Thumbs.db
+
+# ✅ IDE / Editor files
+.vscode/
+.idea/
+
+# ✅ Streamlit config (optional)
+.streamlit/
+
+# ✅ Data files (optional - adjust based on your project)
+data/
+*.csv
+*.xlsx
+*.json
+
+# ✅ Model files (joblib, pickle, etc.)
+*.pkl
+*.joblib
+
+# ✅ Build files
+dist/
+build/
+*.egg-info/
+
+# ✅ Secrets
+secrets.toml
+
+# ✅ Temporary files
+temp/
+tmp/
+
+# ✅ Large files
+*.zip
+*.tar.gz
+
+# ✅ Python environment metadata
+.python-version
